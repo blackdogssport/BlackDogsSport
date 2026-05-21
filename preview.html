@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>77 Store</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- SEARCH -->
+    <div class="topbar">
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Tìm theo barcode (VD: 146888) — Enter để tìm"
+      />
+
+      <button class="theme-btn" onclick="toggleTheme()">
+        Light/Dark
+      </button>
+
+    </div>
+
+    <!-- SIZE FILTER -->
+    <div class="sizes">
+
+      <button class="active" onclick="filterSize('all', this)">Tất cả</button>
+
+      <button onclick="filterSize(35, this)">35</button>
+      <button onclick="filterSize(36, this)">36</button>
+      <button onclick="filterSize(36.5, this)">36.5</button>
+      <button onclick="filterSize(37, this)">37</button>
+      <button onclick="filterSize(37.5, this)">37.5</button>
+      <button onclick="filterSize(38, this)">38</button>
+      <button onclick="filterSize(38.5, this)">38.5</button>
+      <button onclick="filterSize(39, this)">39</button>
+      <button onclick="filterSize(40, this)">40</button>
+      <button onclick="filterSize(41, this)">41</button>
+      <button onclick="filterSize(42, this)">42</button>
+      <button onclick="filterSize(43, this)">43</button>
+      <button onclick="filterSize(44, this)">44</button>
+      <button onclick="filterSize(45, this)">45</button>
+
+    </div>
+
+    <!-- CATEGORY -->
+    <div class="category-bar">
+
+      <select id="sortSelect">
+        <option value="asc">Giá tăng dần</option>
+        <option value="desc">Giá giảm dần</option>
+      </select>
+
+    </div>
+
+    <!-- TITLE -->
+    <h2 class="title">Balo & Tất Bóng Rổ</h2>
+
+    <!-- PRODUCTS -->
+    <div class="products" id="products"></div>
+
+  </div>
+
+  <script src="data/products.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
